@@ -61,59 +61,79 @@ input/output
 
 basic arithmetic
 
-file handling (optional)
+file handling (option)
+Task 4 – Task Automation with Python Scripts
+📌 Overview
 
-How to Run:
+This project demonstrates task automation using Python scripts. The goal of this task is to automate repetitive and time-consuming operations to improve productivity, accuracy, and efficiency.
 
-python stock_tracker.py
-3️⃣ Basic Rule-Based Chatbot
+Automation reduces manual effort and minimizes human errors by executing predefined scripts.
 
-Goal:
-Build a simple chatbot that responds to predefined user inputs.
+🎯 Objectives
 
-Features:
+Automate repetitive tasks using Python
 
-Recognizes inputs like:
+Improve efficiency and save time
 
-"hello"
+Reduce manual errors
 
-"how are you"
+Learn practical scripting for real-world automation
 
-"bye"
-
-Responds with predefined messages
-
-Runs continuously until user exits
-
-Concepts Used:
-
-if-elif
-
-functions
-
-loops
-
-input/output
-
-How to Run:
-
-python chatbot.py
 🛠️ Technologies Used
 
 Python 3.x
 
-No external libraries required
+Standard Python Libraries:
 
-Runs in terminal/command prompt
+os
+
+shutil
+
+datetime
+
+csv
+
+requests (if API automation is included)
+
+smtplib (if email automation is included)
 
 📂 Project Structure
-📦 Python-Mini-Projects
- ┣ 📜 hangman.py
- ┣ 📜 stock_tracker.py
- ┣ 📜 chatbot.py
- ┗ 📜 README.md
-🚀 Learning Outcomes
+Task-4-Automation/
+│
+├── automation_script.py
+├── config.py (optional)
+├── input/ (optional input files)
+├── output/ (generated files)
+└── README.md
+⚙️ Features
 
-Through these projects, I practiced:
+Depending on your implementation, this automation task may include:
 
-Writing clean and structured Python code
+✅ File organization automation
+
+✅ Automated report generation
+
+✅ Data extraction and processing
+
+✅ Email automation
+
+✅ API data fetching
+
+✅ Scheduled task execution
+
+🚀 How to Run
+
+Install Python (3.x recommended)
+
+Clone this repository:
+
+git clone https://github.com/your-username/task-4-automation.git
+
+Navigate to the project folder:
+
+cd task-4-automation
+
+Install required dependencies (if any):
+
+
+
